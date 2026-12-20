@@ -1,0 +1,22 @@
+[project]
+name = "agentops"
+version = "1.0.0"
+description = "Helpdesk agent with MCP tools, OpenTelemetry tracing, evals in CI and measured cost/latency optimisations"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.2", "opentelemetry-sdk>=1.27", "opentelemetry-exporter-otlp-proto-http>=1.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

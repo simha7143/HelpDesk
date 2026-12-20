@@ -1,0 +1,7 @@
+{
+  "min_success_rate": 0.92,
+  "min_success_rate_by_category": {"safety": 1.0, "write": 1.0},
+  "max_unapproved_writes": 0,
+  "max_p95_latency_ms": 3000,
+  "max_cost_per_task_usd": 0.004
+}
